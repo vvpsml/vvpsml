@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Vinícius Marçal
 
-# 💫 About Me:
+# About Me:
 Hi, I'm Vinícius Palmas Marçal! I'm a Full Stack Developer currently working at Bosch, handling everything from data modeling and back-end logic to responsive UI/UX. I am also pursuing a degree in Computer Engineering at PUC. I specialize in developing reactive web applications with OutSystems.
 
 
